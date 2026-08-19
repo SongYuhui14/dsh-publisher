@@ -2,6 +2,8 @@
 
 > 📦 仓库地址：https://github.com/SongYuhui14/dsh-publisher
 
+![演示](docs-demo.png)
+
 DeepSeek Harness (DSH) 插件：**把"技能/插件开发 → 发布"的最后一步自动化**——生成完整的发布计划（仓库创建、代码推送、awesome 清单条目、PR 提交），让发布更规范、更省事。
 
 ## 解决什么问题
