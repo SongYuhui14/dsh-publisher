@@ -62,6 +62,16 @@ lib/publisher.js  — 发布引擎（完整性检查/描述生成/条目生成/�
 lib/index.js      — 插件入口
 ```
 
+
+## 相关作品
+
+- [crypto-evaluation-assistant](https://github.com/SongYuhui14/crypto-evaluation-assistant) — 密评检测辅助
+- [ai-security-assistant](https://github.com/SongYuhui14/ai-security-assistant) — AI 安全评估
+- [dsh-plugin-conflict-advisor](https://github.com/SongYuhui14/dsh-plugin-conflict-advisor) — 插件冲突顾问
+- [dsh-plugin-chooser](https://github.com/SongYuhui14/dsh-plugin-chooser) — 插件评分推荐
+- [dsh-plugin-compat-checker](https://github.com/SongYuhui14/dsh-plugin-compat-checker) — 插件兼容测试
+- [dsh-code-vetter](https://github.com/SongYuhui14/dsh-code-vetter) — AI 代码安全审查
+
 ## 许可
 
 MIT
